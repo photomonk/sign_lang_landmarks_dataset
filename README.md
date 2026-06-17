@@ -263,28 +263,7 @@ Meaning:
 
 ---
 
-## Directory Structure
 
-```text
-dataset/
-│
-├── static/
-│   ├── A/
-│   ├── B/
-│   ├── C/
-│   └── ...
-│
-└── dynamic/
-    ├── hello/
-    │   ├── hello_1.npy
-    │   ├── hello_2.npy
-    │   └── hello_3.npy
-    │
-    ├── bye/
-    └── thanks/
-```
-
----
 
 ## Example Dynamic Sample
 
